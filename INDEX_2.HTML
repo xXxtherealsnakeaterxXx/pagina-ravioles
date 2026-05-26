@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ravioles 2027</title>
+    <meta
+      name="Description"
+      content="Vendemos ravioles para ir a Europa en el 2027"
+    />
+    <!-- css - linkear -->
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <!-- es semantica header -->
+    <header class="header">
+      <div class="logo-container">
+        <img src="../ASSETS/logo_ravioles.jpg" alt="logo de la pagina" class="logo" />
+        <!-- un solo h1 por .html -->
+        <h1>Ravioles 2027</h1>
+      </div>
+      <!-- etiqueta semantica - navegacion -->
+      <nav>
+        <!-- Etiquetas de listas -->
+        <!-- Ordenada, desordenada y de definiciones -->
+        <!-- una etiqueta contenedora -->
+        <ul>
+          <!-- etiquetas de lista -->
+          <li>
+            <!-- link -->
+            <a href="#">Inicio</a>
+          </li>
+          <li>
+            <!-- funcion de a - anchor, una de las funciones es movernos dentro de nuestro sitio -->
+            <a href="#recetas">Nuestras recetas</a>
+          </li>
+          <li><a href="#productos">Productos</a></li>
+          <li>
+            <!-- otra funcion de a es llevarno a otra url  -->
+            <a href="#comprar">Comprar</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="hero">
+        <h2>Hero</h2>
+      </section>
+      <hr>
+      <section id="recetas">
+        <h2> Nuestras <br> recetas </h2> 
+        <div class="card-container">
+          <!-- otra etiqueta semantica - article -->
+          <article class="recetas">
+            <img src="../ASSETS/images.jpg" alt="ravioles de ricota" />
+            <h3>Ravioles de Ricota</h3>
+            <a href="ricota.html" target="_blank">ver receta completa</a>
+            <!-- otra funcion de a - llevarnos a otra pagina de nuestro sitio -->
+          </article>
+          <article class="recetas">
+            <img src="../ASSETS/verdura.jpg" alt="ravioles de verdura" />
+            <h3>Ravioles de verdura</h3>
+            <a href="verdura.html" target="_blank">ver receta completa</a>
+            <!-- otra funcion de a - llevarnos a otra pagina de nuestro sitio -->
+          </article>
+          <article class="recetas">
+            <img src="../ASSETS/carne.jpg" alt="ravioles de carne" />
+            <h3>Ravioles de carne</h3>
+            <a href="carne.html" target="_blank">ver receta completa</a>
+            <!-- otra funcion de a - llevarnos a otra pagina de nuestro sitio -->
+          </article>
+        </div>
+      </section>
+      <section id="productos">
+        <h2>Nuestros <br> productos</h2>
+      </section>
+      <hr>
+      <section id="comprar">
+        <h2>Comprar</h2>
+        <!-- formularios -->
+        <!-- es una etiqueta contenedora de todos las etiquetas de formulario-->
+        <form action="/contact.php" id="formularios">
+          <div>
+            <label for="nombre">Ingrese su nombre</label>
+            <input type="text" id="nombre" placeholder="Juan Perez" />
+          </div>
+          <div>
+            <label for="telefono">Telefono</label>
+            <input id= "telefono" type="tel" placeholder="ingresa tu telefono" />
+          </div>
+          <div><label for="password"><strong>Password</strong></label>
+            <input id= "password" type="password" placeholder="ingresa tu contraseña"/></div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="ejemplo@correo.com"/>
+          </div>
+          <div>
+            <label for= "fecha"><em>Fecha</em></label>
+            <input id="fecha" type="datetime-local" />
+          </div>
+          <div>
+            <label for="color">Color</label>
+            <input id= "color" type="color"/>
+          </div>
+          <div>
+            <label>Subir tu archivo<input type="file" /></label>
+          </div>
+          <div>
+            <!-- los tipo checkbox es para multiple y los radios para uno solo  -->
+            <!-- investigar como se hace que se seleccione solo uno -->
+            <label><input type="checkbox" name="terminos"/>Acpto los terminos y condiciones</label>
+            <!-- para uno solo se usaria la etiqueta radio -->
+             <label><input type="radio" name="producto" value="empanadas"/> Empanadas</label>
+             <label><input type="radio" name="producto" value="ravioles"/> Ravioles</label>
+          </div>
+          <!-- otras etiquetas -->
+           <label for="texto_user">Mensaje</label>
+          <textarea name="texto" id="texto_user"></textarea>
+          <div>
+            <label for="relleno">elige el relleno</label>
+            <select name="relleno" id="relleno">
+              <optgroup label="opciones no vegetarianas">
+              <option value="carne">Carne</option>
+              <option value="ranas">Ranas</option>
+              </optgroup>
+              <!-- sirve para agrupar opciones -->
+              <!-- se puede agregar un titulo, como se hace? -->
+              <optgroup label="opciones vegetarianas">
+                <option value="verduras">Verdura</option>
+              </optgroup>
+            </select>
+            <section class="tabla_prods">
+              <div>
+                <table border="1">
+                  <thead>
+                    <tr>
+                      <th>tipo de producto</th>
+                      <th colspan="2">relleno</th>
+                      <th>precio</th>
+                      <th>fecha precios</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td rowspan="3">ravioles</td>
+                      <td >carne</td>
+                      <td >Verdura</td>
+                      <td>10000</td>
+                      <td rowspan="3"><time datetime="06-05-2026">6 de mayo de 2026</time></td>
+                    </tr>
+                    <tr>
+                      <td>jamon</td>
+                      <td>queso</td>
+                      <td>10000</td>
+                    </tr>
+                    <tr>
+                      <td>ricota</td>
+                      <td>nueces</td>
+                      <td>10000</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+          <input type="submit" />
+        </form>
+
+        <!-- la etiqueta button puede ir fuera de un formulario -->
+        <button>Esto es un boton</button>
+      </section>
+    </main>
+    <footer>
+      <div class="colum-container">
+        <div class="element-1 logo">
+          <!-- agregar logo y texto -->
+        </div>
+        <div class="element-2">
+          <!-- Mapa -->
+          <!-- Embeber contenido -iframe -->
+          <iframe
+            src="https://www.google.com/maps?q=pizza+cala&output=embed"
+            width="400"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <!-- Semantica de direccion -->
+          <address>San Martin de los Andes</address>
+        </div>
+        <hr>
+        <div class="element-3">
+          <p>Seguinos en:</p>
+          <!-- funcionalidad 3 de a -->
+          <ol>
+            <li><a href="https://wa.me/5493644277105" target="_blank"><i>Whatsapp</i></a></li>
+            <li><a href="tel:3644277105"><i>Telefono</i></a></li>
+            <li><a href="mailto:halarcon@epet12smandes.edu.ar"><i>correo</i></a></li>
+          </ol>
+          <!-- ol>li*3>a -->
+        </div>
+      </div>
+      <div class="author">
+        <p>Hecho con amor &lt;3</p>
+        <!-- tabas -->
+        <!-- etiqueta contenedora table -->
+        <table border="1">
+          <!-- tr -> table row -->
+          <!-- th -> table header -->
+          <!-- td -> table data -->
+          <tr>
+            <th>Datos</th>
+            <th>f</th>
+            <th>f<sub>r</sub></th>
+            <th>f <sub>acumulada</sub></th>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>3</td>
+            <td>3/5</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>3</td>
+            <td>3/5</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>3</td>
+            <td>3/5</td>
+            <td>3</td>
+          </tr>
+        </table>
+      </div>
+      <small>la empresa no se hace responsable por ningun efecto secundario que le causen los productos</small>
+    </footer>
+  </body>
+</html>
